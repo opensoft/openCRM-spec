@@ -25,3 +25,7 @@ navigation; authority travels in grants, and a project that keeps spec and
 code in one repository is reviewed identically.
 
 Topic: `xf-project-opencrm`.
+
+## License
+
+The specifications and other material in this repository are licensed under [Apache License 2.0](LICENSE).
